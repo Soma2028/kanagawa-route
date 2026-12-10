@@ -23,7 +23,7 @@ blinker==1.9.0
     # via streamlit
 branca==0.8.2
     # via folium
-certifi==2026.7.22
+certifi==2026.10.18
     # via
     #   httpcore
     #   httpx
