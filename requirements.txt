@@ -19,8 +19,6 @@ attrs==26.1.0
     # via
     #   jsonschema
     #   referencing
-blinker==1.9.0
-    # via streamlit
 branca==0.8.2
     # via folium
 certifi==2026.7.22
@@ -99,7 +97,7 @@ pandas==3.0.5
     #   kanagawa-route
     #   ortools
     #   streamlit
-pillow==12.3.0
+pillow==13.0.0
     # via streamlit
 protobuf==6.33.6
     # via
@@ -146,12 +144,10 @@ starlette==1.6.0
     # via
     #   fastapi
     #   streamlit
-streamlit==1.62.0
+streamlit==1.68.0
     # via kanagawa-route
 threadpoolctl==3.6.0
     # via scikit-learn
-toml==0.10.2
-    # via streamlit
 typing-extensions==4.16.0
     # via
     #   altair
